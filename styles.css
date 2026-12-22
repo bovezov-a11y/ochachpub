@@ -68,6 +68,7 @@ body::before { content: ""; position: fixed; inset: 0 0 auto; height: env(safe-a
 .hero-copy { max-width: 560px; background: rgba(255,255,255,.7); padding: clamp(18px, 3vw, 28px); backdrop-filter: blur(2px); }
 @media (min-width: 901px) { .hero-copy { background: transparent; padding: 0; backdrop-filter: none; } }
 .onair { display: inline-flex; align-items: center; gap: 10px; background: var(--ink); color: #fff; padding: 7px 14px 7px 12px; font: 800 .74rem var(--f-head); letter-spacing: .16em; text-transform: uppercase; }
+.onair span { color: inherit; } /* beats the generic "main span" text colour on the dark strip */
 .eq { display: inline-flex; align-items: flex-end; gap: 2px; height: 14px; }
 .eq i { display: block; width: 3px; height: 100%; background: var(--pop-yellow); transform-origin: bottom; }
 .eq i:nth-child(2) { background: var(--pop-red); } .eq i:nth-child(4) { background: var(--pop-blue); }
